@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ShopNhanh</string>
+    <string name="featured_products">Sản phẩm nổi bật</string>
+    <string name="emoji_search">🔍</string>
+    <string name="no_products_found">Không tìm thấy sản phẩm</string>
+    <string name="no_products_found_desc">Rất tiếc, cửa hàng không có sản phẩm nào khớp với tìm kiếm của bạn.</string>
+</resources>

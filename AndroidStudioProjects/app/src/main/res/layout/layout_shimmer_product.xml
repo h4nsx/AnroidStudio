@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardBackgroundColor="#FFFFFF"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:strokeWidth="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Image container placeholder -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:background="#E0E0E0"/>
+
+        <!-- Info section placeholder -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Title line 1 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="14dp"
+                android:background="#E0E0E0"
+                android:layout_marginBottom="6dp"/>
+
+            <!-- Title line 2 -->
+            <View
+                android:layout_width="120dp"
+                android:layout_height="14dp"
+                android:background="#E0E0E0"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Rating -->
+            <View
+                android:layout_width="50dp"
+                android:layout_height="12dp"
+                android:background="#E0E0E0"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Price -->
+            <View
+                android:layout_width="80dp"
+                android:layout_height="18dp"
+                android:background="#E0E0E0"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Button placeholder -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:background="#E0E0E0"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

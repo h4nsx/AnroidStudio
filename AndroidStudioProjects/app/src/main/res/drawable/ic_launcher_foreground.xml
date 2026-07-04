@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Shopping Bag Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 28,42 Q 28,38 32,38 L 76,38 Q 80,38 80,42 L 84,84 Q 84,88 80,88 L 28,88 Q 24,88 24,84 Z"/>
+
+    <!-- Shopping Bag Handle Left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:fillType="evenOdd"
+        android:pathData="M 38,38 Q 38,24 54,24 Q 70,24 70,38"/>
+
+    <!-- Handle cutout (orange to show handle hole) -->
+    <path
+        android:fillColor="#FF6900"
+        android:pathData="M 38,38 Q 38,26 54,26 Q 70,26 70,38 L 66,38 Q 66,30 54,30 Q 42,30 42,38 Z"/>
+
+    <!-- Lightning Bolt inside the bag -->
+    <path
+        android:fillColor="#FF6900"
+        android:pathData="M 58,48 L 46,64 L 53,64 L 50,80 L 62,60 L 55,60 Z"/>
+
+</vector>

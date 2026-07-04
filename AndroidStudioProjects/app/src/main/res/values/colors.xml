@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF6900</color>
+    <color name="primary_hover">#F55A00</color>
+    <color name="primary_pressed">#D94E00</color>
+    <color name="primary_container">#FFF1E8</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="secondary">#FFB74D</color>
+    <color name="secondary_container">#FFF6E6</color>
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+    <color name="border">#E0E0E0</color>
+    <color name="success">#2E7D32</color>
+    <color name="warning">#F9A825</color>
+    <color name="error">#D32F2F</color>
+    <color name="info">#0288D1</color>
+    
+    <color name="badge_sale">#FF6900</color>
+    <color name="badge_new">#0288D1</color>
+    <color name="badge_hot">#D32F2F</color>
+    <color name="badge_limited">#9C27B0</color>
+</resources>
